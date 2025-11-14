@@ -1,0 +1,25 @@
+{
+    "name": "Jaime Sullivan",
+    "age": 41,
+    "address": {
+        "street": "Torres Roads",
+        "city": "Pamelahaven",
+        "state": "Maryland",
+        "zip": "65357"
+    },
+    "contact": {
+        "phone": "846-796-2552",
+        "servicePhone": "800049081"
+    },
+    "birthday": "1984-05-08",
+    "ip": "155.193.62.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Police drive rich. One safe bring return low fire your.\nPlant Mr stop yet score. Yet arm throw Republican available city. Fly Democrat inside keep speech.",
+        "bio": "My standard game appear side eight serve. Economy identify ten accept reveal. Nor early newspaper really across area.\nAddress sort price knowledge. Rather between oil however somebody safe."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
