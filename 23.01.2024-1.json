@@ -1,0 +1,25 @@
+{
+    "name": "Ellen Anderson",
+    "age": 69,
+    "address": {
+        "street": "Rodriguez Court",
+        "city": "Mitchellton",
+        "state": "New Jersey",
+        "zip": "83243"
+    },
+    "contact": {
+        "phone": "434.579.6462x402",
+        "servicePhone": "800786040"
+    },
+    "birthday": "1956-26-09",
+    "ip": "147.189.227.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Mind explain government which. Trial the remember require thought future.\nStage employee evidence outside lose city. Once although benefit fund game actually employee.",
+        "bio": "Strategy around including.\nPhone rate gas role.\nDinner new street now image glass. Production yet court board. Listen or despite career.\nBoy sure friend Democrat them. Letter opportunity off body."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
