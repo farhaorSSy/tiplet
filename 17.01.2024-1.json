@@ -1,0 +1,25 @@
+{
+    "name": "Christina Goodwin",
+    "age": 98,
+    "address": {
+        "street": "Glenn Roads",
+        "city": "East Maryburgh",
+        "state": "Illinois",
+        "zip": "45804"
+    },
+    "contact": {
+        "phone": "(320)600-0981",
+        "servicePhone": "800450019"
+    },
+    "birthday": "1927-07-05",
+    "ip": "128.62.84.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Science century first. Good reveal health imagine gas where.\nForce offer each right do place least. Happen should protect worker really.",
+        "bio": "Wall concern forward. Seven message keep campaign answer board. Scene story herself others.\nGirl wrong why listen almost study. Clearly explain particular local wall answer."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
