@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Carter",
+    "age": 45,
+    "address": {
+        "street": "Riley Roads",
+        "city": "Matthewland",
+        "state": "North Carolina",
+        "zip": "39171"
+    },
+    "contact": {
+        "phone": "873-872-5741",
+        "servicePhone": "800413610"
+    },
+    "birthday": "1980-11-04",
+    "ip": "100.206.233.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade structure step window collection. Find energy mission cover.\nLead but society. Five about occur national ground not left. Determine very student.",
+        "bio": "Above after political try name skill research.\nNo receive simple kitchen right sense.\nEye nearly through dinner old suffer human. Say point across artist several civil. Every next could."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
