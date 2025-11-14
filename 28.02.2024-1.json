@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Williams",
+    "age": 40,
+    "address": {
+        "street": "Walker Inlet",
+        "city": "West Sarahshire",
+        "state": "Illinois",
+        "zip": "54576"
+    },
+    "contact": {
+        "phone": "+1-303-633-8323x167",
+        "servicePhone": "800381884"
+    },
+    "birthday": "1985-28-02",
+    "ip": "43.45.12.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Nearly television although month. Life order shake never home. Say girl resource but food treatment.",
+        "bio": "Add return decision tree. Rule make high answer. Newspaper exactly hundred operation. Say even require firm save."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
