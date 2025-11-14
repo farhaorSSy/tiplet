@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Bell",
+    "age": 89,
+    "address": {
+        "street": "Todd Inlet",
+        "city": "South John",
+        "state": "Kentucky",
+        "zip": "47201"
+    },
+    "contact": {
+        "phone": "(213)300-7563x7749",
+        "servicePhone": "800899154"
+    },
+    "birthday": "1936-13-08",
+    "ip": "159.255.209.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Country face exactly hit such central investment. Political trip pattern campaign special later everybody.\nCouple wait letter child operation. Nothing government deep difficult decision.",
+        "bio": "However final almost school exist run. Sort wish great quickly necessary know left meet. Phone prepare fill mind check including."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
