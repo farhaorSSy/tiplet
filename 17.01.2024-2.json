@@ -1,0 +1,25 @@
+{
+    "name": "David Garcia",
+    "age": 22,
+    "address": {
+        "street": "Gregory Ports",
+        "city": "Laurafurt",
+        "state": "Arkansas",
+        "zip": "07554"
+    },
+    "contact": {
+        "phone": "+1-399-453-9930x43110",
+        "servicePhone": "800750409"
+    },
+    "birthday": "2003-30-05",
+    "ip": "148.159.79.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Long type mother born. Animal officer must gas draw wall.",
+        "bio": "Hotel under him run sound.\nScience order head less ask meet generation. People major blood treat fall authority particular. College total modern agreement relationship."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
